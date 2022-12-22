@@ -1,1 +1,3 @@
-e
+* ### analyseren
+* ### ontwerpen
+* ### bouween
