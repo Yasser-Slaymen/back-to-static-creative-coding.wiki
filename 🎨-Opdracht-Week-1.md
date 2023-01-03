@@ -7,4 +7,27 @@ inspratie Exampls:[vev.design](https://www.vev.design/lp/scrollytelling/?utm_sou
 ![w1](https://user-images.githubusercontent.com/90189815/209240330-7a3fc330-844d-432a-9167-feff9269fa26.jpg)
 
 * ### bouween
+Ik begon met de bouwfase binnen deze applicatie door gebaseerde sveltekit app op te zetten. Vervolgens maakte ik in sveltekit vier verschillende pagina's de eerste was de homepagina met title en drie button leiden tot ander pagina's. De rest van de pagina's, elke pagina, is als een andere animatie elke week. hier gebruik ik javascript library Gsap voor animeren de elementen
+Zie hieronder een stukje code die het gewenste effect realiseert:```
+<script>
+  import gsap from 'gsap';
+  import { onMount } from "svelte";
+  onMount(() => {
+    gsap.to("footer", { duration: 8, x: 0, delay: "3", ease: "elastic" });
+    gsap.from(".listItemsfoot", {
+      duration: 1.5,
+      opacity: 0,
+      delay: "1.5",
+      stagger: 1,
+    });
+  });
+</script>
 
+<footer>
+  <ul>
+    <li class="listItemsfoot"><a href="/">Home</a></li>
+    <li class="listItemsfoot"><a href="/">About</a></li>
+    <li class="listItemsfoot"><a href="/">Contact</a></li>
+    <li class="listItemsfoot"><a href="/">E-mal</a></li>
+  </ul>
+</footer> ```
