@@ -5,3 +5,39 @@ Zie hieronder een aantal screenshots van websites die mij inspireerde bij het ma
 * ### ontwerpen
 ![w3](https://user-images.githubusercontent.com/90189815/209240560-efa22486-55ba-42e0-869f-ce7b03705098.jpg)
 * ### bouwen
+Ik begon met de bouwfase binnen deze applicatie door gebaseerde sveltekit app op te zetten. Vervolgens maakte ik in sveltekit vier verschillende pagina's de eerste was de homepagina met title en drie button leiden tot ander pagina's. De rest van de pagina's, elke pagina, is als een andere animatie elke week. hier gebruik ik javascript library Gsap voor animeren de elementen Zie hieronder een stukje code die het gewenste effect realiseert:
+
+``
+<script>
+    import {gsap} from 'gsap';
+	import { onMount } from "svelte";
+    onMount(() => {
+        
+         gsap.from('.card', { duration:2, opacity: 0, delay: 1,
+            stagger:1
+        })
+
+    })
+</script>
+<div class="App">
+    <section class="container">
+        <frame class="card">
+            <section class="face face1">
+                <div class="content">
+                 <h3>windows</h3>
+                </div> 
+            </section>
+            <section class="face face2">
+                <div class="content">
+                    <p>
+                        Lorem, ipsum dolor sit amet consectetur adipisicing elit.
+                         Deserunt quidem vero accusantium alias illum expedita commodi 
+                         animi, dolorem, aspernatur cum voluptatibus consequuntur porro, 
+                     <p/>
+                </div> 
+            </section>
+        </frame>
+``
+
+Integreren
+Voor het integreren van dit project heb ik het simpel gehouden, zoals in voorgaande sprints door Vercel te gebruiken. mijn website stond online en is te bezoeken op [Creative - coding](https://back-to-static-creative-coding-eight.vercel.app/)
