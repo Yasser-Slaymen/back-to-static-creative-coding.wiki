@@ -7,7 +7,7 @@ Zie hieronder een aantal screenshots van websites die mij inspireerde bij het ma
 * ### bouwen
 Ik begon met de bouwfase binnen deze applicatie door gebaseerde sveltekit app op te zetten. Vervolgens maakte ik in sveltekit vier verschillende pagina's de eerste was de homepagina met title en drie button leiden tot ander pagina's. De rest van de pagina's, elke pagina, is als een andere animatie elke week. hier gebruik ik javascript library Gsap voor animeren de elementen Zie hieronder een stukje code die het gewenste effect realiseert:
 
-``<script>
+```<script>
     import {gsap} from 'gsap';
 	import { onMount } from "svelte";
     onMount(() => {
@@ -35,7 +35,7 @@ Ik begon met de bouwfase binnen deze applicatie door gebaseerde sveltekit app op
                      <p/>
                 </div> 
             </section>
-        </frame>``
+        </frame>```
 
 Integreren
 Voor het integreren van dit project heb ik het simpel gehouden, zoals in voorgaande sprints door Vercel te gebruiken. mijn website stond online en is te bezoeken op [Creative - coding](https://back-to-static-creative-coding-eight.vercel.app/)
