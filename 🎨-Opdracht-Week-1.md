@@ -32,3 +32,5 @@ Zie hieronder een stukje code die het gewenste effect realiseert:
     <li class="listItemsfoot"><a href="/">E-mal</a></li>
   </ul>
 </footer>```
+* ### Integreren
+Voor het integreren van dit project heb ik het simpel gehouden, zoals in voorgaande sprints door Vercel te gebruiken. mijn website stond online en is te bezoeken op
