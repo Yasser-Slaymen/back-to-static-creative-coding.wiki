@@ -31,7 +31,8 @@ Zie hieronder een stukje code die het gewenste effect realiseert:
     <li class="listItemsfoot"><a href="/">Contact</a></li>
     <li class="listItemsfoot"><a href="/">E-mal</a></li>
   </ul>
-</footer>```
+</footer> 
+```
 
 
 * ### Integreren
