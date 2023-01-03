@@ -35,7 +35,7 @@ Ik begon met de bouwfase binnen deze applicatie door gebaseerde sveltekit app op
                      <p/>
                 </div> 
             </section>
-        </frame>```
+ </frame>```
 
 Integreren
 Voor het integreren van dit project heb ik het simpel gehouden, zoals in voorgaande sprints door Vercel te gebruiken. mijn website stond online en is te bezoeken op [Creative - coding](https://back-to-static-creative-coding-eight.vercel.app/)
