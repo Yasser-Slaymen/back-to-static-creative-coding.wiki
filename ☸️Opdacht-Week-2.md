@@ -1,4 +1,10 @@
 * ### analyseren
+Ik begon aan deze opdracht  met zoeken naar inspiratie op het gebied van micri interactions  gewoon opzoek gaan naar geanimeerde websites waar ik ideeën vandaan kon halen.Toen ik eenmaal inspiratie had gevonden begon ik met het schetsen van een aantal ideeën, zodat ik een visueel beeld kreeg bij mijn ideeën.
+Zie hieronder een aantal screenshots van websites die mij inspireerde bij het maken van mijn opdracht:
+![qhtY8](https://user-images.githubusercontent.com/90189815/210460352-f23e3973-74df-4af3-87f2-c0e2fb80a0a4.png)
+
+![3d-coverflow-effect-slider-with-jquery](https://user-images.githubusercontent.com/90189815/210460392-c6664785-3e95-4070-913b-72f80ab0098e.jpg)
+
 * ### ontwerpen
 
 ![w2](https://user-images.githubusercontent.com/90189815/209240395-c15235ff-9d8c-4d35-9928-5bc14110ae6c.jpg)
